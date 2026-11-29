@@ -1,9 +1,9 @@
 {
-  "id": "2026-11-28-embo-110m-robot-world-model-seed",
-  "section": "Robotics Funding",
-  "headline": "Embo raises $110 million seed round to build world-model AI for robots",
-  "summary": "Robotics AI startup Embo emerged with a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global, NVIDIA and other strategic investors. Embo says it is building a unified model that pretrains on internet-scale video, fine-tunes on experience from a humanoid fleet and uses reinforcement learning to practise motor skills in simulated scenarios. The financing is confirmed, but the company has not disclosed a valuation, commercial product, customer, release date or independent benchmark showing that its approach generalizes reliably in real-world robotics.",
-  "question": "What proof should independent Joiners require from a robot foundation-model startup before trusting its generalization claims: unseen-task success, recovery rates, intervention frequency, safety data, or deployed customer results?",
-  "source": "https://embo.com/introducing-embo",
-  "x_text": "Embo raised a $110M seed led by a16z to build world-model AI for robots. Its plan combines internet video, humanoid-fleet data and reinforcement learning, but it disclosed no product, customer or benchmark. What evidence should prove real-world generalization?"
+  "id": "2026-11-29-robbyant-lingbot-navigation-release",
+  "section": "Open Robotics Models",
+  "headline": "Robbyant releases LingBot-Navi and LingBot-Map 2.0 resources for robot spatial memory",
+  "summary": "Ant Group’s Robbyant released code, weights, technical reports and a 511-scene real-world dataset for LingBot-Navi, a robot navigation model designed to reuse 3D spatial memory across tasks, alongside LingBot-Map 2.0 streaming reconstruction resources. LingBot-Navi is available under Apache 2.0, while the listed LingBot-Map 2.0 base weights use the non-commercial CC BY-NC 4.0 licence. Robbyant reports large reductions in long-distance mapping drift and improved navigation success, but those headline results are company benchmarks and have not yet been independently replicated; the released Map checkpoint also does not include every capability described in the announcement.",
+  "question": "What would make an open robot-navigation release genuinely useful to independent Joiners: commercial licensing, reproducible benchmarks, hardware-agnostic deployment, long-run field tests, or all four?",
+  "source": "https://github.com/Robbyant/lingbot-navi",
+  "x_text": "Robbyant released LingBot-Navi code, weights and a 511-scene dataset for robot navigation with reusable spatial memory, plus LingBot-Map 2.0 resources. Licensing differs and headline benchmarks remain unreplicated. What would make this useful in real deployments?"
 }
