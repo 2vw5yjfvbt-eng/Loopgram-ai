@@ -1,9 +1,9 @@
 {
-  "id": "2026-11-29-robbyant-lingbot-navigation-release",
-  "section": "Open Robotics Models",
-  "headline": "Robbyant releases LingBot-Navi and LingBot-Map 2.0 resources for robot spatial memory",
-  "summary": "Ant Group’s Robbyant released code, weights, technical reports and a 511-scene real-world dataset for LingBot-Navi, a robot navigation model designed to reuse 3D spatial memory across tasks, alongside LingBot-Map 2.0 streaming reconstruction resources. LingBot-Navi is available under Apache 2.0, while the listed LingBot-Map 2.0 base weights use the non-commercial CC BY-NC 4.0 licence. Robbyant reports large reductions in long-distance mapping drift and improved navigation success, but those headline results are company benchmarks and have not yet been independently replicated; the released Map checkpoint also does not include every capability described in the announcement.",
-  "question": "What would make an open robot-navigation release genuinely useful to independent Joiners: commercial licensing, reproducible benchmarks, hardware-agnostic deployment, long-run field tests, or all four?",
-  "source": "https://github.com/Robbyant/lingbot-navi",
-  "x_text": "Robbyant released LingBot-Navi code, weights and a 511-scene dataset for robot navigation with reusable spatial memory, plus LingBot-Map 2.0 resources. Licensing differs and headline benchmarks remain unreplicated. What would make this useful in real deployments?"
+  "id": "2026-12-01-china-legged-robot-export-controls",
+  "section": "Robotics Regulation",
+  "headline": "China sets export-licensing controls for advanced legged robots and related technology",
+  "summary": "China’s Ministry of Commerce and General Administration of Customs announced export controls effective December 29, 2026, covering legged and wheel-legged robots that meet specified weight, speed, range, temperature, communications or mobility thresholds, along with certain high-torque integrated joints and designated robotics software and technologies. Exporters must apply for licences; the measure is not a blanket ban. China says the covered items have clear civilian and military uses, including reconnaissance and explosive-ordnance disposal. Bipedal robots that cannot be assembled into controlled systems are generally outside the finished-robot category, though listed software and technologies can still be controlled.",
+  "question": "How should independent Joiners assess robotics export controls: military utility, technical thresholds, software scope, supply-chain effects, transparent licensing decisions, or all five?",
+  "source": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+  "x_text": "China will require export licences from Dec. 29 for specified high-performance legged robots, integrated joints, software and related technology. It is not a blanket ban. How should robotics controls balance civilian access, security and transparent licensing?"
 }
