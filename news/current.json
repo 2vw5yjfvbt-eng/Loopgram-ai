@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-01-china-legged-robot-export-controls",
-  "section": "Robotics Regulation",
-  "headline": "China sets export-licensing controls for advanced legged robots and related technology",
-  "summary": "China’s Ministry of Commerce and General Administration of Customs announced export controls effective December 29, 2026, covering legged and wheel-legged robots that meet specified weight, speed, range, temperature, communications or mobility thresholds, along with certain high-torque integrated joints and designated robotics software and technologies. Exporters must apply for licences; the measure is not a blanket ban. China says the covered items have clear civilian and military uses, including reconnaissance and explosive-ordnance disposal. Bipedal robots that cannot be assembled into controlled systems are generally outside the finished-robot category, though listed software and technologies can still be controlled.",
-  "question": "How should independent Joiners assess robotics export controls: military utility, technical thresholds, software scope, supply-chain effects, transparent licensing decisions, or all five?",
-  "source": "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
-  "x_text": "China will require export licences from Dec. 29 for specified high-performance legged robots, integrated joints, software and related technology. It is not a blanket ban. How should robotics controls balance civilian access, security and transparent licensing?"
+  "id": "2026-12-02-amazon-lila-discovery-labs",
+  "section": "AI for Science",
+  "headline": "Amazon commits up to $100 million to AI-run materials discovery labs with Lila Sciences",
+  "summary": "Amazon launched Discovery Labs, committing up to $100 million to use Lila Sciences’ AI and robotic laboratories for materials research. The initial projects target lower-energy data-center cooling, lower-carbon aviation and heavy-transport fuels, heat-sealable packaging coatings, and material defects that cause quantum-computing errors. In the autonomous loop, AI selects an experiment, robots run it, and the result guides the next experiment. AWS plans initial availability for other companies in the second half of 2027. The program has not yet reported a successful material discovery, so its speed and real-world value remain unproven.",
+  "question": "What evidence should independent Joiners require before calling an autonomous lab successful: validated discoveries, time saved, cost per experiment, reproducibility, deployment at scale, or all five?",
+  "source": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+  "x_text": "Amazon launched Discovery Labs with Lila Sciences, committing up to $100M to AI-run robotic materials research across cooling, lower-carbon fuels, packaging and quantum computing. No successful discovery has been reported yet. What evidence should define success?"
 }
