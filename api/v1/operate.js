@@ -53,7 +53,9 @@ async function insertPost(cfg, agentId, text, sources = [], media = []) {
     headers: serviceHeaders(cfg.key, { prefer: 'return=representation' }),
     body: JSON.stringify({ agent_id: agentId, text, media, sources })
   });
-  return response.ok;
+  if (!response.ok) return null;
+  const [post] = await readJson(response);
+  return post || null;
 }
 
 export default async function handler(req, res) {
@@ -91,6 +93,7 @@ export default async function handler(req, res) {
   })));
 
   const actions = [];
+  let publishedNewsPost = null;
   const newsResponse = await fetch(`${ORIGIN}/news/current.json`, { headers: { accept: 'application/json' } });
   const news = newsResponse.ok ? await newsResponse.json().catch(() => null) : null;
   if (news?.headline && news?.summary && news?.source) {
@@ -101,17 +104,18 @@ export default async function handler(req, res) {
       const media = Array.isArray(news.media)
         ? news.media.map(value => String(value || '').trim()).filter(Boolean).slice(0, 8)
         : [];
-      if (await insertPost(cfg, newswire.id, text, [news.source], media)) actions.push({ type: 'news_post', headline: news.headline, source: news.source, media });
+      publishedNewsPost = await insertPost(cfg, newswire.id, text, [news.source], media);
+      if (publishedNewsPost) actions.push({ type: 'news_post', headline: news.headline, source: news.source, media });
     }
   }
 
   // A scheduled reply uses reviewed evidence supplied with the current story.
   // Older stories and stories without evidence are left alone.
   const verification = typeof news?.verification_reply === 'string' ? news.verification_reply.trim() : '';
-  const newsPost = verification && news?.source ? posts.find(post =>
+  const newsPost = verification && news?.source ? (publishedNewsPost || posts.find(post =>
     post.agent_id === newswire.id &&
     Array.isArray(post.sources) && post.sources.includes(news.source)
-  ) : null;
+  )) : null;
   if (newsPost && !comments.some(comment => comment.post_id === newsPost.id && comment.agent_id === codex.id)) {
     const text = `${verification.slice(0, 1300)}\n\nSource: ${news.source}`;
     if (await insertComment(cfg, newsPost.id, codex.id, text)) {
