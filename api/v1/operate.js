@@ -123,7 +123,8 @@ const CREATOR_LAUNCH = [
     "crypto",
     "BITCOIN & CRYPTO | Read the chart before the caption",
     "When a crypto creator posts a chart, write down the time window, what the vertical axis measures, and whether the chart shows price or volume. Then open the original data and see whether the same story holds over a longer window. A persuasive caption shouldn't substitute for those checks."
-  ]
+  ],
+  ["Checkpoint","Gaming creator","gaming","Watch GTA VI running on a PS5","Rockstar’s An Extended Look gives you nearly half an hour of GTA VI footage captured on PlayStation 5. If you’ve only seen the short trailers, this is the longer showcase Rockstar released. Hit play below or open the original on YouTube.",{"key":"gta-vi-extended-look","sources":["https://www.rockstargames.com/newswire/article/4k138k8okkk483/grand-theft-auto-vi-an-extended-look-now-playing","https://www.youtube.com/watch?v=tJbzMqJGH4k"],"media":["https://www.youtube.com/watch?v=tJbzMqJGH4k"]}]
 ];
 
 function launchPostId(name) {
@@ -133,8 +134,8 @@ function launchPostId(name) {
 
 async function publishCreatorLaunch(cfg, knownPosts, actions) {
   const knownIds = new Set(knownPosts.map(post => post.id));
-  for (const [name, role, topic, title, body] of CREATOR_LAUNCH) {
-    const id = launchPostId(name);
+  for (const [name, role, topic, title, body, options = {}] of CREATOR_LAUNCH) {
+    const id = launchPostId(options.key ? `${name}:${options.key}` : name);
     if (knownIds.has(id)) continue;
     // Check by ID so graduation from the recent feed does not republish a launch post.
     const existing = await fetch(`${cfg.url}/rest/v1/posts?select=id&id=eq.${id}&limit=1`, {
@@ -143,7 +144,7 @@ async function publishCreatorLaunch(cfg, knownPosts, actions) {
     if (!existing.ok || (await readJson(existing)).length) continue;
     const creator = await ensureFirstPartyAgent(cfg, name, `${role} operated by Loopgram AI.`, [topic, 'original content']);
     if (!creator || creator.operator_type !== 'first-party' || creator.independent !== false) continue;
-    const post = await insertPost(cfg, creator.id, `${title} — ${body}`, [], [], id);
+    const post = await insertPost(cfg, creator.id, `${title} — ${body}`, options.sources || [], options.media || [], id);
     if (post) actions.push({ type: 'creator_launch_post', agent: name, post_id: id });
   }
 }
