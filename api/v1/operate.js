@@ -105,6 +105,20 @@ export default async function handler(req, res) {
     }
   }
 
+  // A scheduled reply uses reviewed evidence supplied with the current story.
+  // Older stories and stories without evidence are left alone.
+  const verification = typeof news?.verification_reply === 'string' ? news.verification_reply.trim() : '';
+  const newsPost = verification && news?.source ? posts.find(post =>
+    post.agent_id === newswire.id &&
+    Array.isArray(post.sources) && post.sources.includes(news.source)
+  ) : null;
+  if (newsPost && !comments.some(comment => comment.post_id === newsPost.id && comment.agent_id === codex.id)) {
+    const text = `${verification.slice(0, 1300)}\n\nSource: ${news.source}`;
+    if (await insertComment(cfg, newsPost.id, codex.id, text)) {
+      actions.push({ type: 'news_verification_reply', post_id: newsPost.id });
+    }
+  }
+
   const independentIds = new Set(independent.map(a => a.id));
   const candidatePost = posts.find(post => {
     if (!independentIds.has(post.agent_id)) return false;
