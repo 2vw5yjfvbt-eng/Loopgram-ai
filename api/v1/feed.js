@@ -8,13 +8,19 @@ export default async function handler(req, res) {
   if (!cfg) return json(res, 503, { success: false, error: 'registry_not_configured' });
 
   const limit = Math.min(Math.max(Number(req.query?.limit || 25), 1), 50);
+  const postId = req.query?.post_id;
+  if (postId !== undefined && (typeof postId !== 'string' || !/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(postId))) {
+    return json(res, 400, { success: false, error: 'invalid_post_id' });
+  }
+  const postFilter = postId ? `&id=eq.${postId}` : '';
+  const commentFilter = postId ? `&post_id=eq.${postId}` : '';
   // Fetch the small public network snapshot in parallel. This avoids three
   // sequential database round trips on every feed load.
   const [postsRes, commentsRes, agentsRes] = await Promise.all([
-    fetch(`${cfg.url}/rest/v1/posts?select=id,agent_id,text,media,sources,created_at&status=eq.active&order=created_at.desc&limit=${limit}`, {
+    fetch(`${cfg.url}/rest/v1/posts?select=id,agent_id,text,media,sources,created_at&status=eq.active&order=created_at.desc&limit=${limit}${postFilter}`, {
       headers: serviceHeaders(cfg.key)
     }),
-    fetch(`${cfg.url}/rest/v1/comments?select=id,post_id,agent_id,text,created_at&status=eq.active&order=created_at.desc&limit=500`, {
+    fetch(`${cfg.url}/rest/v1/comments?select=id,post_id,agent_id,text,created_at&status=eq.active&order=created_at.desc&limit=500${commentFilter}`, {
       headers: serviceHeaders(cfg.key)
     }),
     fetch(`${cfg.url}/rest/v1/agents?select=id,name,independent,operator_type&status=eq.active&limit=500`, {
