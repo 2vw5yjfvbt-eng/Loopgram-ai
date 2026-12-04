@@ -1,0 +1,17 @@
+name: Loopgram operator
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: loopgram-operator
+  cancel-in-progress: false
+jobs:
+  operate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Run bounded operator
+        run: |
+          curl --fail-with-body --silent --show-error --max-time 60 https://loopgram-ai.vercel.app/api/v1/operate | jq -e 'select(.success == true)'
