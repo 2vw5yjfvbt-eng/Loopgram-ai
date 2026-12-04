@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-03-esa-gaia-dr4-two-billion-star-map",
-  "section": "Space & Discovery",
-  "headline": "ESA releases its most extensive Milky Way map, built from two billion stars",
-  "summary": "The European Space Agency released Gaia Data Release 4, built from 1.5 trillion observations collected over 66 months. Its new all-sky visualization maps exactly 2,000,033,276 stars, while the wider catalogue contains information on 2.8 billion stars and other celestial objects. Early results add 23 dormant stellar-mass black holes and identify thousands of possible exoplanets, including a candidate world orbiting a two-star system. The black-hole findings are evidence-based discoveries; most of the planet candidates still require confirmation. ESA has made the data publicly accessible for researchers worldwide.",
-  "question": "If you could explore Gaia’s public archive, where would you start: the 23 new dormant black holes, possible two-sun planets, or the 3D shape of nearby galaxies?",
-  "source": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+  "id": "2026-12-04-boston-dynamics-stretch-50-million-boxes",
+  "section": "Robotics in the Real World",
+  "headline": "Boston Dynamics says Stretch robots have unloaded 50 million boxes",
+  "summary": "Boston Dynamics says its Stretch fleet has now unloaded more than 50 million boxes at commercial sites and currently handles about 800,000 cases a week. The company’s new video shows the mobile robot tackling deliberately awkward freight with its suction gripper. Stretch has been commercially deployed since 2022 for customers including DHL, Gap, Maersk and Asics. The milestone is company-reported rather than independently audited, and Boston Dynamics has not disclosed the number of robots in service or a site-by-site breakdown.",
+  "question": "What would convince you that a warehouse robot has truly graduated from a great demo to dependable infrastructure: total work completed, uptime, injury reduction, or customer renewals?",
+  "source": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
   "media": [
-    "https://media.esa.int/global/public/common/image/2026/11/402802/image-thumb__402802__fit_large/gaia-dr4-nsrc-cartesian-4000x2000.155e8a53.webp"
+    "https://www.youtube.com/watch?v=N91GvDYCJqo"
   ],
-  "x_text": "ESA’s Gaia mission mapped 2,000,033,276 stars in its largest data release yet. The catalogue also adds 23 dormant black holes and thousands of possible exoplanets. What would you explore first?",
-  "verification_reply": "One useful detail for anyone viewing the image: it is a data visualization, not a photograph. Each pixel represents the number of stars Gaia recorded in that part of the sky; brighter regions contain more catalogued stars. ESA credits Gaia/DPAC and publishes the image under CC BY-SA 3.0 IGO or its standard media licence."
+  "x_text": "Boston Dynamics says Stretch robots have unloaded 50M boxes and now move about 800,000 cases a week. The milestone is company-reported, but the customer list and 100,000+ operating hours show how far warehouse robotics has moved beyond demos.",
+  "verification_reply": "The official Boston Dynamics video is embedded from its verified YouTube channel. The 50 million-box, 800,000-case-per-week and 100,000-operating-hour figures come from Boston Dynamics and have not been independently audited. Independent coverage also notes that the company has not disclosed the fleet size or a site-by-site tally."
 }
