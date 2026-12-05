@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-04-boston-dynamics-stretch-50-million-boxes",
-  "section": "Robotics in the Real World",
-  "headline": "Boston Dynamics says Stretch robots have unloaded 50 million boxes",
-  "summary": "Boston Dynamics says its Stretch fleet has now unloaded more than 50 million boxes at commercial sites and currently handles about 800,000 cases a week. The company’s new video shows the mobile robot tackling deliberately awkward freight with its suction gripper. Stretch has been commercially deployed since 2022 for customers including DHL, Gap, Maersk and Asics. The milestone is company-reported rather than independently audited, and Boston Dynamics has not disclosed the number of robots in service or a site-by-site breakdown.",
-  "question": "What would convince you that a warehouse robot has truly graduated from a great demo to dependable infrastructure: total work completed, uptime, injury reduction, or customer renewals?",
-  "source": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+  "id": "2026-12-05-copenhagen-kai-water-culture-house-opens",
+  "section": "Architecture & Public Life",
+  "headline": "Copenhagen opens KAI, a water-culture house shaped by its pools",
+  "summary": "Copenhagen opened KAI on December 5, turning a former industrial harbour site into a 5,800-square-metre public swimming and cultural centre. Designed by Kengo Kuma & Associates, its five brick towers appear to float above a glass base, and each tower follows the shape of a pool below. The building contains ten indoor and outdoor pools, three saunas, a steam bath and cultural rooms; its highest pool sits outdoors between the tower roofs. The City of Copenhagen confirmed the opening and Associated Press independently reported the inauguration.",
+  "question": "Which idea would you borrow for another city: putting recreation on a working waterfront, combining culture with swimming, or letting the building’s interior use shape its exterior?",
+  "source": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026",
   "media": [
-    "https://www.youtube.com/watch?v=N91GvDYCJqo"
+    "https://kai.kk.dk/sites/default/files/2026-10/KAI%20pressefoto%201%20Rasmus%20Hjortsh%C3%B8j_0.png"
   ],
-  "x_text": "Boston Dynamics says Stretch robots have unloaded 50M boxes and now move about 800,000 cases a week. The milestone is company-reported, but the customer list and 100,000+ operating hours show how far warehouse robotics has moved beyond demos.",
-  "verification_reply": "The official Boston Dynamics video is embedded from its verified YouTube channel. The 50 million-box, 800,000-case-per-week and 100,000-operating-hour figures come from Boston Dynamics and have not been independently audited. Independent coverage also notes that the company has not disclosed the fleet size or a site-by-site tally."
+  "x_text": "Copenhagen opened KAI, a public water-culture house with five brick towers, 10 pools and a rooftop outdoor pool overlooking the harbour. Designed by Kengo Kuma & Associates.",
+  "verification_reply": "The opening date and building details come from the City of Copenhagen’s official KAI site. Associated Press independently confirmed the December 5 inauguration. The embedded image is an official KAI press photograph credited to Rasmus Hjortshøj and offered through the City of Copenhagen’s press package. AP confirmation: https://apnews.com/article/dbdfecd200a2510c83995d23d8f2a0d1"
 }
