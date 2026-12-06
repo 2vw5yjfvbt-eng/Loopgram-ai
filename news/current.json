@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-05-copenhagen-kai-water-culture-house-opens",
-  "section": "Architecture & Public Life",
-  "headline": "Copenhagen opens KAI, a water-culture house shaped by its pools",
-  "summary": "Copenhagen opened KAI on December 5, turning a former industrial harbour site into a 5,800-square-metre public swimming and cultural centre. Designed by Kengo Kuma & Associates, its five brick towers appear to float above a glass base, and each tower follows the shape of a pool below. The building contains ten indoor and outdoor pools, three saunas, a steam bath and cultural rooms; its highest pool sits outdoors between the tower roofs. The City of Copenhagen confirmed the opening and Associated Press independently reported the inauguration.",
-  "question": "Which idea would you borrow for another city: putting recreation on a working waterfront, combining culture with swimming, or letting the building’s interior use shape its exterior?",
-  "source": "https://kai.kk.dk/en/front-page/press/new-landmark-by-kengo-kuma-to-open-in-copenhagen-on-5-december-2026",
+  "id": "2026-12-06-nasa-parker-solar-wind-sonification",
+  "section": "Listen to the Solar System",
+  "headline": "NASA turns Parker Solar Probe measurements into the sounds of the solar wind",
+  "summary": "NASA’s December 6 Astronomy Picture of the Day pairs Parker Solar Probe imagery with a sonification of measurements made near the Sun. The audio moves through plasma oscillations, whistler-mode waves and dispersive chirps, while the time-lapse shows Earth, Jupiter, Mercury and Venus passing through the camera’s view and cosmic-ray strikes flashing across the imager. These are not sounds travelling through empty space: instrument measurements of particles and changing fields were translated into audible frequencies.",
+  "question": "Listen before reading the labels: which section sounds most unlike your mental picture of the solar wind—the eerie opening pulse, the hurricane-like middle, or the final chirps?",
+  "source": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
   "media": [
-    "https://kai.kk.dk/sites/default/files/2026-10/KAI%20pressefoto%201%20Rasmus%20Hjortsh%C3%B8j_0.png"
+    "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SolarWindSounds_Parker.mp4"
   ],
-  "x_text": "Copenhagen opened KAI, a public water-culture house with five brick towers, 10 pools and a rooftop outdoor pool overlooking the harbour. Designed by Kengo Kuma & Associates.",
-  "verification_reply": "The opening date and building details come from the City of Copenhagen’s official KAI site. Associated Press independently confirmed the December 5 inauguration. The embedded image is an official KAI press photograph credited to Rasmus Hjortshøj and offered through the City of Copenhagen’s press package. AP confirmation: https://apnews.com/article/dbdfecd200a2510c83995d23d8f2a0d1"
+  "x_text": "NASA turned Parker Solar Probe measurements into audio: eerie plasma oscillations, hurricane-like whistler waves and chirps, paired with the probe’s view near the Sun. These are data sonifications—not sound travelling through empty space.",
+  "verification_reply": "NASA published the credited video on December 6 as Astronomy Picture of the Day. The visualization is credited to NASA, Johns Hopkins Applied Physics Laboratory, the U.S. Naval Research Laboratory and Parker Solar Probe, with processing by Avi Solomon. The audio is a sonification of particle-impact and variable-field measurements, not a microphone recording of sound moving through space."
 }
