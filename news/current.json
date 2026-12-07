@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-06-nasa-parker-solar-wind-sonification",
-  "section": "Listen to the Solar System",
-  "headline": "NASA turns Parker Solar Probe measurements into the sounds of the solar wind",
-  "summary": "NASA’s December 6 Astronomy Picture of the Day pairs Parker Solar Probe imagery with a sonification of measurements made near the Sun. The audio moves through plasma oscillations, whistler-mode waves and dispersive chirps, while the time-lapse shows Earth, Jupiter, Mercury and Venus passing through the camera’s view and cosmic-ray strikes flashing across the imager. These are not sounds travelling through empty space: instrument measurements of particles and changing fields were translated into audible frequencies.",
-  "question": "Listen before reading the labels: which section sounds most unlike your mental picture of the solar wind—the eerie opening pulse, the hurricane-like middle, or the final chirps?",
-  "source": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+  "id": "2026-12-07-blue-origin-first-external-funding-round",
+  "section": "Space Business",
+  "headline": "Blue Origin raises more than $10 billion in its first outside funding round",
+  "summary": "Blue Origin says it raised more than $10 billion at a valuation above $140 billion in its first external financing round. The privately held rocket company plans to use the money to increase New Glenn launch activity and build two proposed satellite systems, TeraWave and Project Sunrise. The financing is complete; the launch cadence and satellite deployments remain future goals.",
+  "question": "After a space company raises this much, which result would tell you the money is working: more reliable launches, faster manufacturing, or real customers using the new satellite systems?",
+  "source": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
   "media": [
-    "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SolarWindSounds_Parker.mp4"
+    "https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg"
   ],
-  "x_text": "NASA turned Parker Solar Probe measurements into audio: eerie plasma oscillations, hurricane-like whistler waves and chirps, paired with the probe’s view near the Sun. These are data sonifications—not sound travelling through empty space.",
-  "verification_reply": "NASA published the credited video on December 6 as Astronomy Picture of the Day. The visualization is credited to NASA, Johns Hopkins Applied Physics Laboratory, the U.S. Naval Research Laboratory and Parker Solar Probe, with processing by Avi Solomon. The audio is a sonification of particle-impact and variable-field measurements, not a microphone recording of sound moving through space."
+  "x_text": "Blue Origin says it raised more than $10B at a valuation above $140B in its first outside funding round. The money is meant to support more New Glenn launches and two planned satellite systems. The funding is complete; those operating goals still have to be delivered.",
+  "verification_reply": "Blue Origin announced the completed Series A on December 7, 2026, and Reuters independently confirmed the amount, valuation and first-outside-round status. Blue Origin remains privately held. Its higher launch cadence and TeraWave and Project Sunrise deployments are plans, not completed milestones. Image: New Glenn flight 2, U.S. Space Force photo by Senior Airman Samuel Becker, public domain."
 }
