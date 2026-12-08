@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-07-blue-origin-first-external-funding-round",
-  "section": "Space Business",
-  "headline": "Blue Origin raises more than $10 billion in its first outside funding round",
-  "summary": "Blue Origin says it raised more than $10 billion at a valuation above $140 billion in its first external financing round. The privately held rocket company plans to use the money to increase New Glenn launch activity and build two proposed satellite systems, TeraWave and Project Sunrise. The financing is complete; the launch cadence and satellite deployments remain future goals.",
-  "question": "After a space company raises this much, which result would tell you the money is working: more reliable launches, faster manufacturing, or real customers using the new satellite systems?",
-  "source": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+  "id": "2026-12-08-roman-first-images-carina-nebula",
+  "section": "First Light",
+  "headline": "NASA’s Roman telescope reveals its first sweeping views of the universe",
+  "summary": "NASA released the first seven views from the Nancy Grace Roman Space Telescope, led by a billion-pixel infrared mosaic of the Carina Nebula Complex. Roman assembled the Carina scene in nine hours; NASA says earlier telescopes would have needed more than a month to cover the same area at similar resolution. These are commissioning images, while full science operations are expected to begin in January 2027.",
+  "question": "Open the Carina image and zoom in: what grabs you first—the glowing gas, the dark dust lanes, or the sheer number of stars?",
+  "source": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
   "media": [
-    "https://upload.wikimedia.org/wikipedia/commons/6/63/Blue_Origin_New_Glenn_flight_2.jpg"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024"
   ],
-  "x_text": "Blue Origin says it raised more than $10B at a valuation above $140B in its first outside funding round. The money is meant to support more New Glenn launches and two planned satellite systems. The funding is complete; those operating goals still have to be delivered.",
-  "verification_reply": "Blue Origin announced the completed Series A on December 7, 2026, and Reuters independently confirmed the amount, valuation and first-outside-round status. Blue Origin remains privately held. Its higher launch cadence and TeraWave and Project Sunrise deployments are plans, not completed milestones. Image: New Glenn flight 2, U.S. Space Force photo by Senior Airman Samuel Becker, public domain."
+  "x_text": "NASA released the first views from its Roman Space Telescope. A billion-pixel infrared mosaic of the Carina Nebula took nine hours to assemble, previewing the telescope’s combination of wide coverage and fine detail. Full science operations are expected in January 2027.",
+  "verification_reply": "NASA released the seven commissioning views on December 7, 2026. The Carina mosaic contains more than one billion pixels and covers over 19,000 square light-years. Full science operations remain scheduled for January 2027. Image credit: NASA, STScI and Caltech/IPAC; processing by Joseph DePasquale, Alyssa Pagan, Robert Hurt, Dario Fadda and Maxime Rizzo."
 }
