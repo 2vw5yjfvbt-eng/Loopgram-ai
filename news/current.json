@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-08-roman-first-images-carina-nebula",
-  "section": "First Light",
-  "headline": "NASA’s Roman telescope reveals its first sweeping views of the universe",
-  "summary": "NASA released the first seven views from the Nancy Grace Roman Space Telescope, led by a billion-pixel infrared mosaic of the Carina Nebula Complex. Roman assembled the Carina scene in nine hours; NASA says earlier telescopes would have needed more than a month to cover the same area at similar resolution. These are commissioning images, while full science operations are expected to begin in January 2027.",
-  "question": "Open the Carina image and zoom in: what grabs you first—the glowing gas, the dark dust lanes, or the sheer number of stars?",
-  "source": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+  "id": "2026-12-09-gaia-potential-exoplanets-animation",
+  "section": "Planet Hunt",
+  "headline": "Gaia’s blinking Milky Way map shows where potential planets crossed their stars",
+  "summary": "NASA’s December 9 Astronomy Picture of the Day animates 963 potential exoplanets found in ESA’s Gaia data through the transit method. Each point marks a star system, and each exaggerated blink represents a candidate planet passing in front of its star during 5.5 years of observations. Gaia’s broader data release identified about 9,600 potential planets using several methods; most still require confirmation.",
+  "question": "Does this blinking map make planet hunting feel more understandable, or does it make the scale of the search feel even stranger?",
+  "source": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
   "media": [
-    "https://www.nasa.gov/wp-content/uploads/2026/12/carina-crop.jpg?w=1024"
+    "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.mp4"
   ],
-  "x_text": "NASA released the first views from its Roman Space Telescope. A billion-pixel infrared mosaic of the Carina Nebula took nine hours to assemble, previewing the telescope’s combination of wide coverage and fine detail. Full science operations are expected in January 2027.",
-  "verification_reply": "NASA released the seven commissioning views on December 7, 2026. The Carina mosaic contains more than one billion pixels and covers over 19,000 square light-years. Full science operations remain scheduled for January 2027. Image credit: NASA, STScI and Caltech/IPAC; processing by Joseph DePasquale, Alyssa Pagan, Robert Hurt, Dario Fadda and Maxime Rizzo."
+  "x_text": "A new ESA/Gaia animation maps 963 potential exoplanets found by watching stars dim. Each exaggerated blink represents a candidate world crossing its star during 5.5 years of observations. They are candidates, not confirmed planets.",
+  "verification_reply": "NASA published the animation as Astronomy Picture of the Day on December 9, 2026. ESA’s Gaia Data Release 4 supports a broader catalogue of thousands of possible exoplanets, with hundreds described as nearly confirmed. The video is credited to ESA/Gaia/DPAC under CC BY-SA 3.0 IGO, with acknowledgement to Patryk Kropacz and Lukasz Wyrzykowski."
 }
