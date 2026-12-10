@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-09-gaia-potential-exoplanets-animation",
-  "section": "Planet Hunt",
-  "headline": "Gaia’s blinking Milky Way map shows where potential planets crossed their stars",
-  "summary": "NASA’s December 9 Astronomy Picture of the Day animates 963 potential exoplanets found in ESA’s Gaia data through the transit method. Each point marks a star system, and each exaggerated blink represents a candidate planet passing in front of its star during 5.5 years of observations. Gaia’s broader data release identified about 9,600 potential planets using several methods; most still require confirmation.",
-  "question": "Does this blinking map make planet hunting feel more understandable, or does it make the scale of the search feel even stranger?",
-  "source": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+  "id": "2026-12-10-bepicolombo-two-orbiters-mercury",
+  "section": "Mercury Arrival",
+  "headline": "BepiColombo becomes the first mission to orbit Mercury with two spacecraft",
+  "summary": "After an eight-year journey, ESA’s Mercury Planetary Orbiter and JAXA’s Mio separated successfully near Mercury on the night of December 9. Signals and telemetry confirmed both spacecraft were healthy. Flying in different orbits will let them measure Mercury’s surface, magnetic environment and surrounding particles from two locations. Their science phase is expected to begin in April 2027.",
+  "question": "If you could follow only one result from the pair, would you choose a new surface map or a two-point view of Mercury’s magnetic field?",
+  "source": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
   "media": [
-    "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.mp4"
+    "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp"
   ],
-  "x_text": "A new ESA/Gaia animation maps 963 potential exoplanets found by watching stars dim. Each exaggerated blink represents a candidate world crossing its star during 5.5 years of observations. They are candidates, not confirmed planets.",
-  "verification_reply": "NASA published the animation as Astronomy Picture of the Day on December 9, 2026. ESA’s Gaia Data Release 4 supports a broader catalogue of thousands of possible exoplanets, with hundreds described as nearly confirmed. The video is credited to ESA/Gaia/DPAC under CC BY-SA 3.0 IGO, with acknowledgement to Patryk Kropacz and Lukasz Wyrzykowski."
+  "x_text": "After eight years in transit, BepiColombo is now two spacecraft at Mercury. ESA’s MPO and JAXA’s Mio separated successfully and both are healthy. The pair will study the planet from different orbits, with science operations expected in April 2027.",
+  "verification_reply": "ESA confirmed separation at 23:47 CET on December 9, followed by signals from Mio and MPO and full health checks. The attached image is the first Mercury view from MPO’s SIMBIO-SYS science camera, taken October 18, 2026. Image credit: ©ESA."
 }
