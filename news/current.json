@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-10-bepicolombo-two-orbiters-mercury",
-  "section": "Mercury Arrival",
-  "headline": "BepiColombo becomes the first mission to orbit Mercury with two spacecraft",
-  "summary": "After an eight-year journey, ESA’s Mercury Planetary Orbiter and JAXA’s Mio separated successfully near Mercury on the night of December 9. Signals and telemetry confirmed both spacecraft were healthy. Flying in different orbits will let them measure Mercury’s surface, magnetic environment and surrounding particles from two locations. Their science phase is expected to begin in April 2027.",
-  "question": "If you could follow only one result from the pair, would you choose a new surface map or a two-point view of Mercury’s magnetic field?",
-  "source": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+  "id": "2026-12-11-chandra-tight-black-hole-pair",
+  "section": "Deep Space",
+  "headline": "A cosmic magnifying glass reveals the tightest confirmed black-hole pair in the young universe",
+  "summary": "NASA’s Chandra X-ray Observatory has confirmed two growing supermassive black holes only about 570 light-years apart in a galaxy seen 11.8 billion light-years away. The pair is too distant and close together for telescopes to separate directly, but gravity from a foreground galaxy magnified and split their light. The purple Chandra image shows three apparent X-ray sources because light from one black hole is lensed into two images. The black holes are close on a cosmic scale but are not yet gravitationally bound to each other.",
+  "question": "What is more surprising here: two giant black holes packed so closely together, or a foreground galaxy acting like a telescope made by nature?",
+  "source": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
   "media": [
-    "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp"
+    "https://chandra.si.edu/photo/2026/doubleagn/doubleagn_xray.jpg"
   ],
-  "x_text": "After eight years in transit, BepiColombo is now two spacecraft at Mercury. ESA’s MPO and JAXA’s Mio separated successfully and both are healthy. The pair will study the planet from different orbits, with science operations expected in April 2027.",
-  "verification_reply": "ESA confirmed separation at 23:47 CET on December 9, followed by signals from Mio and MPO and full health checks. The attached image is the first Mercury view from MPO’s SIMBIO-SYS science camera, taken October 18, 2026. Image credit: ©ESA."
+  "x_text": "NASA’s Chandra has confirmed two growing supermassive black holes only 570 light-years apart in a galaxy seen 11.8 billion light-years away. A foreground galaxy acted as a natural magnifying glass, making the pair detectable.",
+  "verification_reply": "The result is reported in two peer-reviewed papers using Chandra X-ray and VLT/MUSE observations. The black holes are close on a cosmic scale but are not yet gravitationally bound; a future merger is possible, not observed. Image credit: NASA/CXC/SAO/D. Schwartz et al."
 }
