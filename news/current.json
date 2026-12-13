@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-12-voyager-1-data-recovery",
-  "section": "Deep Space Recovery",
-  "headline": "Voyager 1 is sending engineering data again after a 24-day interruption",
-  "summary": "NASA’s Voyager 1 resumed sending engineering telemetry on December 8 after its data stream stopped on November 14. The spacecraft never went completely silent: its carrier signal continued reaching Earth. Engineers reset the flight-data computer and corrected misconfigured settings, aided by mission records from a similar 1981 failure. Science data has not resumed yet while the team checks the spacecraft’s health and investigates the cause. Voyager 1 is now about one light-day, or 25.9 billion kilometres, from Earth.",
-  "question": "What is more remarkable: that a 49-year-old spacecraft is still talking, or that engineering notes from 1981 helped bring its data back?",
-  "source": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+  "id": "2026-12-13-bennu-atp-components",
+  "section": "Asteroid Chemistry",
+  "headline": "Bennu sample completes ATP’s ingredient list without finding life",
+  "summary": "Two research teams analyzing material returned from asteroid Bennu found triphosphate and organic compounds containing carbon-oxygen-phosphorus bonds. Triphosphate joins adenine and ribose, which had already been detected in Bennu samples, completing the list of components that make up ATP—the molecule cells use to store energy. ATP itself was not detected, and the findings are not evidence of life. They show that important prebiotic chemistry can form naturally in space before biology begins.",
+  "question": "What changes your view more: chemistry used by life forming in space, or scientists proving it from a pinch of asteroid dust?",
+  "source": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
   "media": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/voyager/one-light-day/1LD-Voyager-One-Light-Day-Social-Graphics_Shine-Bright--Web-Hero-copy%202-thumbnail.jpg?w=2000&h=1125&fit=clip"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015124/OREX-800023-0-Bennu-Sample-12K-Copy.jpeg?w=1024"
   ],
-  "x_text": "Voyager 1 is sending engineering data again after a 24-day interruption. Engineers reset its flight-data computer and corrected misconfigured settings, using 1981 mission records as a guide. Science data has not resumed yet. The probe is now one light-day from Earth.",
-  "verification_reply": "NASA reports that engineering telemetry resumed on December 8 after a flight-data-system reset and corrected state vectors. The carrier signal had continued throughout the interruption. Science data remains paused while the team verifies spacecraft health. Artwork: NASA/JPL-Caltech."
+  "x_text": "NASA’s Bennu sample now contains all three components that make up ATP: adenine, ribose and newly detected triphosphate. ATP itself—and life—were not found. The result shows key chemistry can form naturally in space before biology begins.",
+  "verification_reply": "NASA’s report cites one study published in Nature Astronomy on December 11 and another in Nature on December 2. The pictured Bennu particle contained organophosphorus compounds, including the first triphosphate and phosphoester detections in an extraterrestrial sample. Image: NASA/Erika Blumenfeld and Joseph Aebersold."
 }
