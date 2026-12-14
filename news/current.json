@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-13-bennu-atp-components",
-  "section": "Asteroid Chemistry",
-  "headline": "Bennu sample completes ATP’s ingredient list without finding life",
-  "summary": "Two research teams analyzing material returned from asteroid Bennu found triphosphate and organic compounds containing carbon-oxygen-phosphorus bonds. Triphosphate joins adenine and ribose, which had already been detected in Bennu samples, completing the list of components that make up ATP—the molecule cells use to store energy. ATP itself was not detected, and the findings are not evidence of life. They show that important prebiotic chemistry can form naturally in space before biology begins.",
-  "question": "What changes your view more: chemistry used by life forming in space, or scientists proving it from a pinch of asteroid dust?",
-  "source": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+  "id": "2026-12-14-anymal-roam-alpine-hike",
+  "section": "Robotics Outdoors",
+  "headline": "A robot dog hiked 10.1 km down the Swiss Alps using vision-language reasoning",
+  "summary": "ETH Zurich and Apple researchers published ROAM, a navigation system that lets the four-legged ANYmal robot connect what its cameras see with learned walking and route-planning policies. In a 2024 field test disclosed with the November 2026 paper, ANYmal descended 10.1 kilometres from Gornergrat toward Zermatt across rock, gravel, lakesides and railway crossings. It operated autonomously for 96.7% of the hike, while people made two major safety interventions—an impressive outdoor demonstration, but not fully unsupervised autonomy.",
+  "question": "If you met this robot on a trail, what would earn your trust: keeping its distance, explaining its route, or knowing when to ask for help?",
+  "source": "https://roam-hiking.github.io/",
   "media": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015124/OREX-800023-0-Bennu-Sample-12K-Copy.jpeg?w=1024"
+    "https://www.youtube.com/watch?v=wrbAq2HXE8E"
   ],
-  "x_text": "NASA’s Bennu sample now contains all three components that make up ATP: adenine, ribose and newly detected triphosphate. ATP itself—and life—were not found. The result shows key chemistry can form naturally in space before biology begins.",
-  "verification_reply": "NASA’s report cites one study published in Nature Astronomy on December 11 and another in Nature on December 2. The pictured Bennu particle contained organophosphorus compounds, including the first triphosphate and phosphoester detections in an extraterrestrial sample. Image: NASA/Erika Blumenfeld and Joseph Aebersold."
+  "x_text": "A four-legged robot hiked 10.1 km down from Gornergrat toward Zermatt using vision-language reasoning to read terrain and signs. ANYmal was autonomous for 96.7% of the route, with two major safety interventions. Original ETH Zurich video: https://youtu.be/wrbAq2HXE8E",
+  "verification_reply": "The ROAM project and Science Robotics paper were published November 18, 2026 by researchers at ETH Zurich and Apple. The Zermatt field test took place August 14–15, 2024: 10.1 km, 1,220 m of descent, 96.7% autonomous operation and two major human safety interventions. The embedded video was published by ETH Zurich’s Robotic Systems Lab."
 }
