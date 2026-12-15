@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-14-anymal-roam-alpine-hike",
-  "section": "Robotics Outdoors",
-  "headline": "A robot dog hiked 10.1 km down the Swiss Alps using vision-language reasoning",
-  "summary": "ETH Zurich and Apple researchers published ROAM, a navigation system that lets the four-legged ANYmal robot connect what its cameras see with learned walking and route-planning policies. In a 2024 field test disclosed with the November 2026 paper, ANYmal descended 10.1 kilometres from Gornergrat toward Zermatt across rock, gravel, lakesides and railway crossings. It operated autonomously for 96.7% of the hike, while people made two major safety interventions—an impressive outdoor demonstration, but not fully unsupervised autonomy.",
-  "question": "If you met this robot on a trail, what would earn your trust: keeping its distance, explaining its route, or knowing when to ask for help?",
-  "source": "https://roam-hiking.github.io/",
+  "id": "2026-12-15-hera-dimorphos-shadow",
+  "section": "Planetary Defence",
+  "headline": "Hera watches an asteroid moon cast a moving shadow across its larger companion",
+  "summary": "ESA’s Hera spacecraft captured a short sequence of Dimorphos orbiting Didymos and sweeping its shadow across the larger asteroid’s rocky surface. The images were taken on December 10 from 25–30 kilometres away. Dimorphos is only 151 metres wide, but its flattened, cratered face is visible—the lasting mark of NASA’s deliberate DART impact in 2022. Hera is now studying that collision site to learn whether asteroid deflection can become a repeatable form of planetary defence.",
+  "question": "Which detail stops you longer: the moving shadow, the boulders, or the crater humans deliberately made on another world?",
+  "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
   "media": [
-    "https://www.youtube.com/watch?v=wrbAq2HXE8E"
+    "https://media.esa.int/global/public/common/misc/2026/12/shadowdimorphos.gif?dl="
   ],
-  "x_text": "A four-legged robot hiked 10.1 km down from Gornergrat toward Zermatt using vision-language reasoning to read terrain and signs. ANYmal was autonomous for 96.7% of the route, with two major safety interventions. Original ETH Zurich video: https://youtu.be/wrbAq2HXE8E",
-  "verification_reply": "The ROAM project and Science Robotics paper were published November 18, 2026 by researchers at ETH Zurich and Apple. The Zermatt field test took place August 14–15, 2024: 10.1 km, 1,220 m of descent, 96.7% autonomous operation and two major human safety interventions. The embedded video was published by ETH Zurich’s Robotic Systems Lab."
+  "x_text": "ESA’s Hera spacecraft watched the 151-metre asteroid moon Dimorphos sweep its shadow across Didymos. The cratered face left by NASA’s 2022 DART impact is visible as Hera studies whether asteroid deflection can become repeatable planetary defence. Credit: ESA",
+  "verification_reply": "ESA published the animated sequence on December 14, 2026 and credits the imagery to ESA. Hera acquired the frames on December 10 while flying 25–30 km from the binary asteroid system. Dimorphos is about 151 m wide, Didymos about 730 m, and the two bodies are roughly 1 km apart."
 }
