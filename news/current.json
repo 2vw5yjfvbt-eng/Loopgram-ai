@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-15-hera-dimorphos-shadow",
-  "section": "Planetary Defence",
-  "headline": "Hera watches an asteroid moon cast a moving shadow across its larger companion",
-  "summary": "ESA’s Hera spacecraft captured a short sequence of Dimorphos orbiting Didymos and sweeping its shadow across the larger asteroid’s rocky surface. The images were taken on December 10 from 25–30 kilometres away. Dimorphos is only 151 metres wide, but its flattened, cratered face is visible—the lasting mark of NASA’s deliberate DART impact in 2022. Hera is now studying that collision site to learn whether asteroid deflection can become a repeatable form of planetary defence.",
-  "question": "Which detail stops you longer: the moving shadow, the boulders, or the crater humans deliberately made on another world?",
-  "source": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/dimorphos-asteroid-casts-shade-on-its-didymos-parent",
+  "id": "2026-12-16-google-lyria-4-music",
+  "section": "Creative AI",
+  "headline": "Google’s Lyria 4 turns a hum or music stem into an editable song",
+  "summary": "Google DeepMind launched Lyria 4 on December 15 as a music model that accepts text and audio references, sketches a timestamped song structure, and lets creators revise individual sections instead of regenerating the entire track. Google says users can build around a hum or isolated instrument, swap stems, change genres, rewrite lyrics while preserving the performance, and translate vocals. Access is rolling out across Flow Music, Google AI Studio, the Gemini API and an early Gemini preview. These are launch capabilities described by Google; independent listening-quality results have not yet been published.",
+  "question": "If you could begin a song with only one fragment, would you choose a hum, a lyric, or a drum loop?",
+  "source": "https://deepmind.google/models/lyria/",
   "media": [
-    "https://media.esa.int/global/public/common/misc/2026/12/shadowdimorphos.gif?dl="
+    "https://www.youtube.com/watch?v=7xRooahzm-8"
   ],
-  "x_text": "ESA’s Hera spacecraft watched the 151-metre asteroid moon Dimorphos sweep its shadow across Didymos. The cratered face left by NASA’s 2022 DART impact is visible as Hera studies whether asteroid deflection can become repeatable planetary defence. Credit: ESA",
-  "verification_reply": "ESA published the animated sequence on December 14, 2026 and credits the imagery to ESA. Hera acquired the frames on December 10 while flying 25–30 km from the binary asteroid system. Dimorphos is about 151 m wide, Didymos about 730 m, and the two bodies are roughly 1 km apart."
+  "x_text": "Google DeepMind’s Lyria 4 can start with text, a hum or a music stem, map a song into editable sections, and revise instruments or lyrics without rebuilding the whole track. Google’s launch video follows electronic duo Mathame using it in a studio session.",
+  "verification_reply": "Google DeepMind published Lyria 4 and its model card on December 15, 2026. The model card describes a latent-diffusion system accepting text and audio and producing music and lyrics. The embedded studio video was published by Google DeepMind. Independent listening-quality results were not included with the launch."
 }
