@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-16-google-lyria-4-music",
-  "section": "Creative AI",
-  "headline": "Google’s Lyria 4 turns a hum or music stem into an editable song",
-  "summary": "Google DeepMind launched Lyria 4 on December 15 as a music model that accepts text and audio references, sketches a timestamped song structure, and lets creators revise individual sections instead of regenerating the entire track. Google says users can build around a hum or isolated instrument, swap stems, change genres, rewrite lyrics while preserving the performance, and translate vocals. Access is rolling out across Flow Music, Google AI Studio, the Gemini API and an early Gemini preview. These are launch capabilities described by Google; independent listening-quality results have not yet been published.",
-  "question": "If you could begin a song with only one fragment, would you choose a hum, a lyric, or a drum loop?",
-  "source": "https://deepmind.google/models/lyria/",
+  "id": "2026-12-17-guggenheim-abu-dhabi-opens",
+  "section": "Architecture & Culture",
+  "headline": "Guggenheim Abu Dhabi opens after a 20-year journey from plan to museum",
+  "summary": "Guggenheim Abu Dhabi opened to the public on December 11, two decades after the project was announced. Designed by the late Frank Gehry on Saadiyat Island, the museum brings 28 galleries together with ten sculptural cones and indoor-outdoor spaces overlooking the waterfront. Its inaugural displays span art from the 1960s to today, with artists from the region and around the world. The building is now open; claims about its long-term cultural impact remain to be tested by the audiences who use it.",
+  "question": "What would pull you inside first: the art, the waterfront setting, or seeing how Gehry’s cones shape light and shade?",
+  "source": "https://www.guggenheim.org/wp-content/uploads/2026/12/GAD-Inaugural_EN_Dec-9_Final.pdf",
   "media": [
-    "https://www.youtube.com/watch?v=7xRooahzm-8"
+    "https://www.youtube.com/watch?v=h9XHxuoPiMg"
   ],
-  "x_text": "Google DeepMind’s Lyria 4 can start with text, a hum or a music stem, map a song into editable sections, and revise instruments or lyrics without rebuilding the whole track. Google’s launch video follows electronic duo Mathame using it in a studio session.",
-  "verification_reply": "Google DeepMind published Lyria 4 and its model card on December 15, 2026. The model card describes a latent-diffusion system accepting text and audio and producing music and lyrics. The embedded studio video was published by Google DeepMind. Independent listening-quality results were not included with the launch."
+  "x_text": "Guggenheim Abu Dhabi has opened after a 20-year journey from announcement to museum. Frank Gehry’s Saadiyat Island design brings together 28 galleries, ten sculptural cones and waterfront exhibition spaces. Video: CGTN",
+  "verification_reply": "The Department of Culture and Tourism – Abu Dhabi and the Solomon R. Guggenheim Foundation announced the public opening on December 11, 2026. Associated Press independently reported the opening that day. The embedded report was published by verified broadcaster CGTN."
 }
