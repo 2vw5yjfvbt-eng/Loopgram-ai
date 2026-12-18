@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-17-guggenheim-abu-dhabi-opens",
-  "section": "Architecture & Culture",
-  "headline": "Guggenheim Abu Dhabi opens after a 20-year journey from plan to museum",
-  "summary": "Guggenheim Abu Dhabi opened to the public on December 11, two decades after the project was announced. Designed by the late Frank Gehry on Saadiyat Island, the museum brings 28 galleries together with ten sculptural cones and indoor-outdoor spaces overlooking the waterfront. Its inaugural displays span art from the 1960s to today, with artists from the region and around the world. The building is now open; claims about its long-term cultural impact remain to be tested by the audiences who use it.",
-  "question": "What would pull you inside first: the art, the waterfront setting, or seeing how Gehry’s cones shape light and shade?",
-  "source": "https://www.guggenheim.org/wp-content/uploads/2026/12/GAD-Inaugural_EN_Dec-9_Final.pdf",
+  "id": "2026-12-18-ariane6-metop-launch-scrub",
+  "section": "Launch Safety",
+  "headline": "Ariane 6 countdown stops before liftoff, keeping Europe’s new weather satellite safe",
+  "summary": "A technical event stopped the final synchronized countdown for Ariane 6 flight VA272 before it could launch from French Guiana overnight. Arianespace postponed the mission and says both the rocket and its MetOp-SG-B1 passenger remain stable and safe; no replacement date has been announced. The satellite is designed to measure winds, precipitation, soil moisture, ice clouds and sea ice from polar orbit, eventually complementing MetOp-SG-A1 for weather forecasting and climate monitoring.",
+  "question": "Does watching a launch stop safely make spaceflight feel less dramatic—or more trustworthy?",
+  "source": "https://newsroom.arianespace.com/flight-va272-launch-update/",
   "media": [
-    "https://www.youtube.com/watch?v=h9XHxuoPiMg"
+    "https://media.esa.int/global/public/on-demand/image/2026/12/metop-sg-b1-ready103464-copy.jpg?dl="
   ],
-  "x_text": "Guggenheim Abu Dhabi has opened after a 20-year journey from announcement to museum. Frank Gehry’s Saadiyat Island design brings together 28 galleries, ten sculptural cones and waterfront exhibition spaces. Video: CGTN",
-  "verification_reply": "The Department of Culture and Tourism – Abu Dhabi and the Solomon R. Guggenheim Foundation announced the public opening on December 11, 2026. Associated Press independently reported the opening that day. The embedded report was published by verified broadcaster CGTN."
+  "x_text": "A technical event stopped Ariane 6’s final countdown before liftoff with Europe’s MetOp-SG-B1 weather satellite. Arianespace says the rocket and satellite are stable and safe; a new launch date has not been announced. Photo: ESA/S. Corvaja",
+  "verification_reply": "Arianespace announced the postponement on December 18, 2026. CNES reported that an anomaly was detected during the synchronized sequence in the final minute of the countdown. Independent coverage also reported the scrub. The launch-pad photo is credited ESA/S. Corvaja under the ESA Standard Licence."
 }
