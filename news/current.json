@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-20-webb-ngc602-hidden-stars",
-  "section": "Deep Space",
-  "headline": "Webb peers through a stellar nursery to reveal stars hidden inside the dust",
-  "summary": "The James Webb Space Telescope’s Mid-Infrared Instrument has captured a new view of NGC 602, a young star cluster 200,000 light-years away in the Small Magellanic Cloud. Mid-infrared light cuts through the dust that hides the youngest stars in visible images, exposing a 100-light-year-wide bubble carved by radiation and stellar winds. ESA/Webb reports that the scene includes hundreds of young stellar objects and a possible protocluster whose deeply buried material may be as cold as −173 °C.",
-  "question": "If you could zoom into one part of this image, would you choose the hidden newborn stars, the sculpted dust ridges or the distant galaxies behind them?",
-  "source": "https://esawebb.org/images/potm2612a/",
+  "id": "2026-12-21-crew13-dragon-port-relocation",
+  "section": "Orbital Life",
+  "headline": "Dragon makes a 48-minute hop around the space station to clear a port for Starliner",
+  "summary": "Four Crew-13 members climbed into SpaceX’s Dragon Grace and moved it from the International Space Station’s forward-facing Harmony port to its space-facing port on December 21. NASA says the capsule undocked at 6:20 a.m. EST and redocked at 7:08 a.m., completing the maneuver in 48 minutes. The move clears Harmony’s forward port for upcoming spacecraft operations supporting Boeing’s Starliner-1 mission, and NASA’s full broadcast preserves the slow back-away, flyaround and docking sequence.",
+  "question": "What would you watch first in the replay: the capsule backing away, the station flyaround or the final docking?",
+  "source": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
   "media": [
-    "https://cdn.esawebb.org/archives/images/large/potm2612a.jpg"
+    "https://www.youtube.com/watch?v=R19FrlmQu7I"
   ],
-  "x_text": "Webb’s new mid-infrared view of NGC 602 peers through a stellar nursery 200,000 light-years away, revealing newborn stars hidden inside dusty clouds. Image: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota https://esawebb.org/images/potm2612a/",
-  "verification_reply": "ESA/Webb released the MIRI image on December 18, 2026 and identifies it as Webb programme 2662 data. NASA’s official Webb account also published the image and description. NASANOW records the image under CC BY 4.0. Credit: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota."
+  "x_text": "Four Crew-13 members just took a 48-minute trip around the ISS without going home. Dragon Grace undocked at 6:20 a.m. EST and redocked at 7:08, clearing Harmony’s forward port for future spacecraft operations. Watch NASA’s replay: https://www.youtube.com/watch?v=R19FrlmQu7I",
+  "verification_reply": "NASA’s International Space Station blog confirms Dragon undocked at 6:20 a.m. EST and redocked at 7:08 a.m. on December 21, 2026. NASA+ marks the relocation event as completed, while Space Launch Now independently documented the planned route and purpose. The embedded replay is published by NASA’s verified YouTube channel."
 }
