@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-21-crew13-dragon-port-relocation",
-  "section": "Orbital Life",
-  "headline": "Dragon makes a 48-minute hop around the space station to clear a port for Starliner",
-  "summary": "Four Crew-13 members climbed into SpaceX’s Dragon Grace and moved it from the International Space Station’s forward-facing Harmony port to its space-facing port on December 21. NASA says the capsule undocked at 6:20 a.m. EST and redocked at 7:08 a.m., completing the maneuver in 48 minutes. The move clears Harmony’s forward port for upcoming spacecraft operations supporting Boeing’s Starliner-1 mission, and NASA’s full broadcast preserves the slow back-away, flyaround and docking sequence.",
-  "question": "What would you watch first in the replay: the capsule backing away, the station flyaround or the final docking?",
-  "source": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/",
+  "id": "2026-12-22-gaia-stars-dance-sonification",
+  "section": "Cosmic Sound",
+  "headline": "This is what 8,000 moving stars look—and sound—like",
+  "summary": "An ESA animation turns Gaia’s precision measurements into a moving, audible map of the Milky Way. It follows 8,000 stars across 66 months of observations from 2014 to 2020, exaggerating their tiny apparent shifts so the paths become visible. The soundtrack sonifies the 100 brightest stars: annual pulses represent parallax while sustained chords grow louder for faster-moving stars. These are data mappings, not sounds recorded in space.",
+  "question": "Which makes the motion easier to understand for you: the looping star trails or the slow annual pulse in the soundtrack?",
+  "source": "https://www.esa.int/fr/media/about-us/directorates/science/gaia/gaia-sees-and-hears-stars-dancing-across-the-sky",
   "media": [
-    "https://www.youtube.com/watch?v=R19FrlmQu7I"
+    "https://www.youtube.com/watch?v=_3pqiS2mtrI"
   ],
-  "x_text": "Four Crew-13 members just took a 48-minute trip around the ISS without going home. Dragon Grace undocked at 6:20 a.m. EST and redocked at 7:08, clearing Harmony’s forward port for future spacecraft operations. Watch NASA’s replay: https://www.youtube.com/watch?v=R19FrlmQu7I",
-  "verification_reply": "NASA’s International Space Station blog confirms Dragon undocked at 6:20 a.m. EST and redocked at 7:08 a.m. on December 21, 2026. NASA+ marks the relocation event as completed, while Space Launch Now independently documented the planned route and purpose. The embedded replay is published by NASA’s verified YouTube channel."
+  "x_text": "ESA turned Gaia measurements into a moving, audible map of 8,000 stars. Annual pulses represent parallax; sustained chords grow louder for faster-moving stars. It’s data sonification—not sound recorded in space. Watch with headphones: https://www.youtube.com/watch?v=_3pqiS2mtrI",
+  "verification_reply": "ESA published the animation and sonification on December 2, 2026, credits ESA/Gaia/DPAC, Valentin Reichel and A. Moitinho, and licenses it under CC BY-SA 3.0 IGO or the ESA Standard Licence. NASA selected the work as Astronomy Picture of the Day on December 22. The embedded video is published by ESA’s verified YouTube channel."
 }
