@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-23-webb-hebe-first-stars",
-  "section": "Cosmic Dawn",
-  "headline": "Webb may have found clusters of the universe’s first kind of stars",
-  "summary": "A tiny pink-white smudge in this Webb image may hold some of the earliest stars ever formed. Hebe existed only 440 million years after the big bang. Webb detected strong hydrogen and helium signals but no heavier elements, and models of pristine Population III stars fit the data better than the black-hole and later-star alternatives the researchers tested. The evidence is compelling, but it is an interpretation of the spectrum—not a picture of individual first stars.",
-  "question": "Does seeing the whole field make Hebe feel more astonishing, or does the tiny speck make the discovery harder to grasp?",
-  "source": "https://esawebb.org/images/weic2623a/",
+  "id": "2026-12-24-nasa-moonfall-drone-tests",
+  "section": "Space Robotics",
+  "headline": "NASA is testing the software for drones built to hop across the Moon",
+  "summary": "NASA’s Jet Propulsion Laboratory is flying a commercial drone on Earth to test software for MoonFall. The three spacecraft planned for the Moon will use small rocket engines instead of rotors to hop across terrain near the lunar south pole and scout places rovers may not reach. NASA is targeting 2028. The image is an artist’s concept. Image credit: NASA/JPL-Caltech.",
+  "question": "If a lunar drone could send back one close-up, where would you send it first?",
+  "source": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
   "media": [
-    "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?fit=clip&h=620&w=1280"
+    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg"
   ],
-  "x_text": "That tiny pink-white smudge may hold clusters of the universe’s first kind of stars. Webb saw strong hydrogen and helium but no heavier elements in Hebe, as it existed 440 million years after the big bang. Image + evidence: https://esawebb.org/images/weic2623a/",
-  "verification_reply": "ESA/Webb and NASA/STScI released the Hebe result on December 18, 2026. The interpretation is supported by three research papers and independently described by the Max Planck Society; the teams tested later-generation stars and black-hole scenarios, which fit the observed spectrum less well. The image is published by ESA/Webb under CC BY 4.0. Credit: NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS."
+  "x_text": "How do you fly a drone where there’s no air? Use rockets. NASA is testing MoonFall’s flight software on Earth. Three spacecraft are planned to hop across the Moon’s south polar region. https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+  "verification_reply": "NASA/JPL reported the Earth-based field tests on December 23, 2026. The commercial test drone is distinct from the planned lunar spacecraft, and the 2028 date is a mission target. Concept artwork credit: NASA/JPL-Caltech. NASA media guidance: https://www.nasa.gov/nasa-brand-center/images-and-media/"
 }
