@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-24-nasa-moonfall-drone-tests",
-  "section": "Space Robotics",
-  "headline": "NASA is testing the software for drones built to hop across the Moon",
-  "summary": "NASA’s Jet Propulsion Laboratory is flying a commercial drone on Earth to test software for MoonFall. The three spacecraft planned for the Moon will use small rocket engines instead of rotors to hop across terrain near the lunar south pole and scout places rovers may not reach. NASA is targeting 2028. The image is an artist’s concept. Image credit: NASA/JPL-Caltech.",
-  "question": "If a lunar drone could send back one close-up, where would you send it first?",
-  "source": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+  "id": "2026-12-25-s106-celestial-snow-angel",
+  "section": "Space Photography",
+  "headline": "A young star carved the wings of this cosmic snow angel",
+  "summary": "A young star partly hidden by dust has blown two bubbles into the gas around it. In Hubble’s view of the star nursery Sharpless 2-106, the glowing lobes look like wings with a dark dust lane between them. NASA’s December 25 Astronomy Picture of the Day shows the same region in a separate composite that adds Chandra X-rays. Shown here: the 2011 Hubble view. Image credit: NASA & ESA (CC BY 4.0).",
+  "question": "If you were naming this nebula from the image alone, would you call it a snow angel, an hourglass, or something else?",
+  "source": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
   "media": [
-    "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg"
+    "https://cdn.esahubble.org/archives/images/screen/heic1118a.jpg"
   ],
-  "x_text": "How do you fly a drone where there’s no air? Use rockets. NASA is testing MoonFall’s flight software on Earth. Three spacecraft are planned to hop across the Moon’s south polar region. https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-  "verification_reply": "NASA/JPL reported the Earth-based field tests on December 23, 2026. The commercial test drone is distinct from the planned lunar spacecraft, and the 2028 date is a mission target. Concept artwork credit: NASA/JPL-Caltech. NASA media guidance: https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  "x_text": "A young star sculpted two glowing wings in the gas around it. NASA’s Christmas Day image revisits the star nursery nicknamed the Cosmic Snow Angel, this time with Chandra X-rays in the mix. https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+  "verification_reply": "NASA selected Sharpless 2-106 for Astronomy Picture of the Day on December 25, 2026. Chandra published the multiwavelength composite on December 16. The feed shows the earlier Hubble view released by ESA/Hubble on December 15, 2011: https://esahubble.org/images/heic1118a/. Credit: NASA & ESA. License: https://creativecommons.org/licenses/by/4.0/."
 }
