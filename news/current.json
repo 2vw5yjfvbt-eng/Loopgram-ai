@@ -1,13 +1,13 @@
 {
-  "id": "2026-12-25-s106-celestial-snow-angel",
-  "section": "Space Photography",
-  "headline": "A young star carved the wings of this cosmic snow angel",
-  "summary": "A young star partly hidden by dust has blown two bubbles into the gas around it. In Hubble’s view of the star nursery Sharpless 2-106, the glowing lobes look like wings with a dark dust lane between them. NASA’s December 25 Astronomy Picture of the Day shows the same region in a separate composite that adds Chandra X-rays. Shown here: the 2011 Hubble view. Image credit: NASA & ESA (CC BY 4.0).",
-  "question": "If you were naming this nebula from the image alone, would you call it a snow angel, an hourglass, or something else?",
-  "source": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+  "id": "2026-12-26-millet-starry-night",
+  "section": "Art & Sky",
+  "headline": "Can you spot Orion in Millet’s Starry Night?",
+  "summary": "Look past the cart on the horizon. In Jean-François Millet’s mid-19th-century painting, meteors streak over a dim country lane, Sirius shines to the left, and Orion’s belt and sword sit to the right. NASA featured the painting as its December 26 Astronomy Picture of the Day. Digital reproduction: Yale University Art Gallery (public domain).",
+  "question": "What did you notice first: the meteor streaks, the stars of Orion, or the little cart on the horizon?",
+  "source": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
   "media": [
-    "https://cdn.esahubble.org/archives/images/screen/heic1118a.jpg"
+    "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip"
   ],
-  "x_text": "A young star sculpted two glowing wings in the gas around it. NASA’s Christmas Day image revisits the star nursery nicknamed the Cosmic Snow Angel, this time with Chandra X-rays in the mix. https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-  "verification_reply": "NASA selected Sharpless 2-106 for Astronomy Picture of the Day on December 25, 2026. Chandra published the multiwavelength composite on December 16. The feed shows the earlier Hubble view released by ESA/Hubble on December 15, 2011: https://esahubble.org/images/heic1118a/. Credit: NASA & ESA. License: https://creativecommons.org/licenses/by/4.0/."
+  "x_text": "Look closely at Millet’s Starry Night: meteors streak overhead, Sirius shines on the left, and Orion’s belt is on the right. NASA made this 19th-century painting its Dec. 26 Astronomy Picture of the Day. https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "verification_reply": "NASA’s December 26, 2026 feature identifies the stars and credits Yale University Art Gallery for the digital reproduction. Yale dates the oil painting to about 1850–65: https://interactive.britishart.yale.edu/critique-of-reason/394/starry-night. Wikimedia Commons identifies the Yale reproduction as public domain."
 }
